@@ -1,3 +1,4 @@
 |Date|Time Spent|What I did|
 |----|----------|----------|
 |05/29/25|30 min|created GitHub page and set up directory structure|
+|05/30/25|30 min|researched pi4j and added it to dependencies of gradle build|
